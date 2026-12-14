@@ -165,9 +165,9 @@ print("\nPlot saved!")
 
 
 print("""
-==============================
+=============================
 KEY TAKEAWAYS
-==============================
+=============================
 - Decision tree asks yes or no questions
 - Each question splits data into two groups
 - Deeper tree = more complex = more overfit
