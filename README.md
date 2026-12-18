@@ -84,9 +84,10 @@ ml-techniques-core/
 │ │ │ ├── theory.md
 │ │ │ ├── code.py
 │ │ │ └── data/weather.csv
-│ │ ├── 
+│ │ ├── 08_model_interpretability
 │ │ │ ├── theory.md
-
+│ │ │ ├── code.py
+│ │ │ └──
 ```
 ---
 
